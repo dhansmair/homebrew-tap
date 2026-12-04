@@ -1,8 +1,8 @@
 class Erwin < Formula
   desc "Tiling window manager for macOS with workspaces side by side"
   homepage "https://github.com/dhansmair/erwin"
-  url "https://github.com/dhansmair/erwin/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "9dce3a071b177cfd9ad4e32bdde7cd35ea491ebe7f7516eb0a2eff8903db1cb0"
+  url "https://github.com/dhansmair/erwin/archive/refs/tags/v0.5.1.tar.gz"
+  sha256 "0896adf8150b7521db659babd48dbf4170a8bbbf184e086f53a3514092ec9b93"
   license "MIT"
   head "https://github.com/dhansmair/erwin.git", branch: "main"
 
